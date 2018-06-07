@@ -7,7 +7,7 @@ The app itself simply renders a color onto the entire screen, and then changes t
 
 Example from https://developer.android.com/ndk/samples/sample_na
 
-See video demo
+See video demo https://www.youtube.com/watch?v=rS4FtvXPE8M
 
 1. Click File menu, then select **Open file**
 <img src="https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025406_CPP%20N-IDE.jpg" width="600"/>
