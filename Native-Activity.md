@@ -7,22 +7,22 @@ The app itself simply renders a color onto the entire screen, and then changes t
 
 Example from https://developer.android.com/ndk/samples/sample_na
 
-See video demo 
+See video demo
 
 1. Click File menu, then select **Open file**
-![](https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025406_CPP%20N-IDE.jpg)
+<img src="https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025406_CPP%20N-IDE.jpg" width="600"/>
 
 2. Go to directory ``/sdcard/CPlusPlusNIDE/Examples/native-activity`` and select ``native-activity.c`` to open it
-![](https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025432_CPP%20N-IDE.jpg)
+<img src="https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025432_CPP%20N-IDE.jpg" width="600"/>
 
 3. Select ``native-activity.c`` to open it
-![](https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025627_CPP%20N-IDE.jpg)
+<img src="https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025627_CPP%20N-IDE.jpg" width="600"/>
 
 4. Now click **Run** button on the action bar
 5. You can enter ``CFLAGS``, ``CXXFLAGS`` or ``LDFLAGS`` if need needed. In this case, just click **Build** button
-![](https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-030204_CPP%20N-IDE.jpg)
+<img src="https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-030204_CPP%20N-IDE.jpg" width="600"/>
 
 6. Wait for build complete and see result, perfect.
-![](https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025751_CPP%20N-IDE.jpg)
+<img src="https://github.com/tranleduy2000/c_cpp_compiler/blob/master/wiki/native_activity/images/Screenshot_20180608-025751_CPP%20N-IDE.jpg" width="600"/>
 
 
